@@ -276,6 +276,38 @@ def verification_text(res: dict, st: dict, cap: float, live_var: str, inst_n: in
     return "\n".join(lines)
 
 
+HEARTBEAT_HOUR_UTC = 18   # premier passage après 18 h UTC (≈ 19-20 h à Paris)
+
+
+def heartbeat_text(st: dict, live: bool, now_ms: int) -> str:
+    """Bilan quotidien : prouve que le bot tourne, même sans ouverture ni fermeture."""
+    hist = st.get("history") or []
+    eq = hist[-1][1] if hist else 0.0
+    start = hist[0][1] if hist else eq
+    day_ago = next((v for t, v in reversed(hist) if t <= now_ms - 86_400_000), start)
+    peak = st.get("peak_equity") or eq
+    pos = st.get("positions") or {}
+    n_short = sum(1 for p in pos.values() if p["ct"] < 0)
+    upl = sum(p["upl"] for p in pos.values())
+    pct = lambda a, b: f"{100 * (a / b - 1):+.1f} %" if b else "n/d"
+    lines = [f"BILAN DU JOUR — bot OKX ({'RÉEL' if live else 'À BLANC'}, mode {st.get('mode')}) : en marche ✅",
+             f"Capital : {fmt_usd(eq)} — 24 h : {pct(eq, day_ago)} — depuis le départ : {pct(eq, start)}",
+             f"Écart au plus haut : {pct(eq, peak)}",
+             f"Positions : {len(pos)} ({len(pos) - n_short} achats, {n_short} ventes) — résultat latent {fmt_usd(upl)}"]
+    return "\n".join(lines)
+
+
+def maybe_heartbeat(st: dict, tg: Telegram, live: bool, now_ms: int | None = None) -> bool:
+    now_ms = now_ms or int(time.time() * 1000)
+    now = pd.Timestamp(now_ms, unit="ms", tz="UTC")
+    day = now.strftime("%Y-%m-%d")
+    if now.hour < HEARTBEAT_HOUR_UTC or st.get("last_heartbeat_day") == day:
+        return False
+    tg.send(heartbeat_text(st, live, now_ms))
+    st["last_heartbeat_day"] = day
+    return True
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--state", default="state/live_state.json")
@@ -299,6 +331,8 @@ def main(argv=None):
         log.info("Résultat : %s", json.dumps(res, default=str)[:4000])
         if a.verification:
             tg.send(verification_text(res, st, cap, live_var, len(instrument_map(okx))))
+        else:
+            maybe_heartbeat(st, tg, live)
     except Exception:
         rc = 1
         err = traceback.format_exc()

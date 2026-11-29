@@ -144,3 +144,4 @@ ils sont considérés comme validés (D-001 à D-004).
 - 2026-11-18 — D-010 portage C1 : échec de justesse ; D-011 bot en simulation (GitHub Actions + Telegram).
 - 2026-11-18 — Premier cycle simulé OK ; Maxime vise le réel dans une semaine.
 - 2026-11-23 — Bot réel (T3, X-Perps, à blanc par défaut, stops chez OKX, messages Telegram ouverture/fermeture seulement) ; correction de la sauvegarde de la simulation.
+- 2026-11-29 — Bilan Telegram quotidien du bot réel (premier passage après 18 h UTC) : capital, variation 24 h, écart au plus haut, positions.
