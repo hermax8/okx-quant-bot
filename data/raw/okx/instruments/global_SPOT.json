@@ -27,7 +27,7 @@
   "maxIcebergSz": "9999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "4700",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -84,7 +84,7 @@
   "maxIcebergSz": "99999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "2200",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -141,7 +141,7 @@
   "maxIcebergSz": "999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "32000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -457,7 +457,13 @@
    "AUD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796019900000",
+    "newValue": "9700",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -1224,7 +1230,13 @@
    "AED"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796091300000",
+    "newValue": "280000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -2353,7 +2365,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796028000000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -2443,7 +2461,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "3000",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -2503,7 +2521,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "4300",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -2593,7 +2611,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796014800000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -2670,7 +2694,7 @@
   "freq": "",
   "futureSettlement": false,
   "groupId": "18",
-  "initPxLmtPct": "0.1",
+  "initPxLmtPct": "0.02",
   "instCategory": "1",
   "instFamily": "",
   "instId": "ACE-EUR",
@@ -2687,7 +2711,7 @@
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
-  "maxPxLmtPct": "0.05",
+  "maxPxLmtPct": "0.3",
   "maxStopSz": "1000000",
   "maxTriggerSz": "99999999999999.0000000000000000",
   "maxTwapSz": "99999999999999.0000000000000000",
@@ -2863,7 +2887,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "2600",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -4333,7 +4357,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796118300000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -4543,7 +4573,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "2200",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -4603,7 +4633,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "3500",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -4783,7 +4813,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "1300",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -4807,7 +4837,7 @@
   "shortPosRemainingQuota": "",
   "state": "live",
   "stk": "",
-  "tickSz": "0.00001",
+  "tickSz": "0.000001",
   "tradeQuoteCcyList": [
    "EURC",
    "EUR"
@@ -5233,7 +5263,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796004300000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -5713,7 +5749,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796120400000",
+    "newValue": "1900",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -5803,7 +5845,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "6400",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -6043,7 +6085,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "4000",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -6133,7 +6175,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796020800000",
+    "newValue": "1200",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -6583,7 +6631,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "1100",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -6673,7 +6721,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796006100000",
+    "newValue": "1700",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -6913,7 +6967,18 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796007840000",
+    "newValue": "0.00001",
+    "param": "tickSz"
+   },
+   {
+    "effTime": "1796015700000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -6943,7 +7008,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "90000",
+  "maxMktAmt": "32000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -7003,7 +7068,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "4000",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -7123,7 +7188,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "3000",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -7213,7 +7278,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796017200000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -7483,7 +7554,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "7600",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -7573,7 +7644,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796031900000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -7663,7 +7740,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "15000",
+  "maxMktAmt": "5700",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -7783,7 +7860,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "4900",
+  "maxMktAmt": "1100",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -7843,7 +7920,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "3000",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -7993,7 +8070,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796122500000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -8083,7 +8166,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "4700",
+  "maxMktAmt": "1300",
   "maxMktSz": "999999",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -8173,7 +8256,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796020200000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -8203,7 +8292,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "1300",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -8443,7 +8532,7 @@
   "maxIcebergSz": "999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999999",
-  "maxMktAmt": "4000",
+  "maxMktAmt": "1600",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -8713,7 +8802,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796025600000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -9163,7 +9258,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "3200",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -9253,7 +9348,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796109600000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -9613,7 +9714,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796123700000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -9793,7 +9900,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796019300000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -9973,7 +10086,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796028900000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -10333,7 +10452,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796016600000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -10933,7 +11058,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796004600000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -11413,7 +11544,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796005560000",
+    "newValue": "0.000001",
+    "param": "tickSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -11503,7 +11640,7 @@
   "maxIcebergSz": "999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999999",
-  "maxMktAmt": "4500",
+  "maxMktAmt": "1700",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -11773,7 +11910,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796027700000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -11893,7 +12036,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796120100000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -12163,7 +12312,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "2100",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -12553,7 +12702,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796023800000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -12763,7 +12918,7 @@
   "maxIcebergSz": "999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999999",
-  "maxMktAmt": "5100",
+  "maxMktAmt": "1300",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -12853,7 +13008,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796024700000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -13213,7 +13374,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796117100000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -13267,7 +13434,7 @@
   "shortPosRemainingQuota": "",
   "state": "live",
   "stk": "",
-  "tickSz": "0.00001",
+  "tickSz": "0.000001",
   "tradeQuoteCcyList": [
    "EURC",
    "EUR"
@@ -13423,7 +13590,7 @@
   "maxIcebergSz": "999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999999",
-  "maxMktAmt": "1600",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -13633,7 +13800,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796109000000",
+    "newValue": "1200",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -13993,7 +14166,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796019600000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -14053,7 +14232,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796021400000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -14203,7 +14388,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "1900",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -14503,7 +14688,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "3200",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -14623,7 +14808,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "1200",
+  "maxMktAmt": "1000",
   "maxMktSz": "999999",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -14743,7 +14928,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "1500",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -14863,7 +15048,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "1900",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -15013,7 +15198,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796027400000",
+    "newValue": "2000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -15283,7 +15474,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "5700",
+  "maxMktAmt": "2300",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -15343,7 +15534,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "4000",
+  "maxMktAmt": "1600",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -15493,7 +15684,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796037900000",
+    "newValue": "1400",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -15613,7 +15810,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796121600000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -15763,7 +15966,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "7700",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -15883,7 +16086,7 @@
   "maxIcebergSz": "999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999999",
-  "maxMktAmt": "8700",
+  "maxMktAmt": "1600",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -15907,7 +16110,7 @@
   "shortPosRemainingQuota": "",
   "state": "live",
   "stk": "",
-  "tickSz": "0.001",
+  "tickSz": "0.0001",
   "tradeQuoteCcyList": [
    "EURC",
    "EUR"
@@ -16273,7 +16476,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796121000000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -16663,7 +16872,7 @@
   "maxIcebergSz": "999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999999",
-  "maxMktAmt": "6400",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -16753,7 +16962,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796018100000",
+    "newValue": "1400",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -16963,7 +17178,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "1300",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -17227,19 +17442,13 @@
   "shortPosRemainingQuota": "",
   "state": "live",
   "stk": "",
-  "tickSz": "0.001",
+  "tickSz": "0.0001",
   "tradeQuoteCcyList": [
    "EURC",
    "EUR"
   ],
   "uly": "",
-  "upcChg": [
-   {
-    "effTime": "1795399560000",
-    "newValue": "0.0001",
-    "param": "tickSz"
-   }
-  ]
+  "upcChg": []
  },
  {
   "alias": "",
@@ -17299,7 +17508,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796123100000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -17419,7 +17634,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796015400000",
+    "newValue": "4100",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -17599,7 +17820,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796019000000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -17839,7 +18066,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796016000000",
+    "newValue": "1100",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -18019,7 +18252,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796126100000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -18259,7 +18498,13 @@
    "EUR"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796125500000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -18859,7 +19104,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1600",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -19000,7 +19245,13 @@
    "TRY"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796092200000",
+    "newValue": "2200",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -20539,7 +20790,13 @@
    "TRY"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796005680000",
+    "newValue": "0.001",
+    "param": "tickSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -21109,7 +21366,13 @@
    "TRY"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796121300000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -22420,7 +22683,13 @@
    "TRY"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796004960000",
+    "newValue": "0.0001",
+    "param": "tickSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -23275,7 +23544,13 @@
    "TRY"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796092500000",
+    "newValue": "2400",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -23555,12 +23830,18 @@
   "shortPosRemainingQuota": "",
   "state": "live",
   "stk": "",
-  "tickSz": "0.01",
+  "tickSz": "0.001",
   "tradeQuoteCcyList": [
    "TRY"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796014200000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -23845,7 +24126,13 @@
    "TRY"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796103900000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -25099,7 +25386,13 @@
    "TRY"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796105100000",
+    "newValue": "2400",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -25156,7 +25449,13 @@
    "TRY"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796009400000",
+    "newValue": "1200",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -26742,7 +27041,7 @@
   "freq": "",
   "futureSettlement": false,
   "groupId": "12",
-  "initPxLmtPct": "0.1",
+  "initPxLmtPct": "0.02",
   "instCategory": "1",
   "instFamily": "",
   "instId": "ACE-USDT",
@@ -26759,7 +27058,7 @@
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
-  "maxPxLmtPct": "0.05",
+  "maxPxLmtPct": "0.6",
   "maxStopSz": "1000000",
   "maxTriggerSz": "99999999999999.0000000000000000",
   "maxTwapSz": "99999999999999.0000000000000000",
@@ -27020,7 +27319,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796040000000",
+    "newValue": "1300",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -27227,7 +27532,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "12000",
+  "maxMktAmt": "3900",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -27994,7 +28299,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "11000",
+  "maxMktAmt": "3200",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -29498,7 +29803,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796108700000",
+    "newValue": "3800",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -29793,7 +30104,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796094300000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -29823,7 +30140,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "1800",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -30796,7 +31113,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796112000000",
+    "newValue": "20000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -31268,7 +31591,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796004360000",
+    "newValue": "0.00001",
+    "param": "tickSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -31416,7 +31745,7 @@
   "maxIcebergSz": "999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999999",
-  "maxMktAmt": "5600",
+  "maxMktAmt": "2300",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -32360,7 +32689,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "4600",
+  "maxMktAmt": "1100",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -34100,7 +34429,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796010900000",
+    "newValue": "5000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -35988,7 +36323,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796005320000",
+    "newValue": "0.000001",
+    "param": "tickSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -36460,7 +36801,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796034600000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -36490,7 +36837,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "6200",
+  "maxMktAmt": "1800",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -36726,7 +37073,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "1500",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -36814,7 +37161,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796018400000",
+    "newValue": "1500",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -37729,7 +38082,7 @@
   "maxIcebergSz": "999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999999",
-  "maxMktAmt": "12000",
+  "maxMktAmt": "4000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -37989,12 +38342,18 @@
   "shortPosRemainingQuota": "",
   "state": "live",
   "stk": "",
-  "tickSz": "0.0001",
+  "tickSz": "0.00001",
   "tradeQuoteCcyList": [
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796011200000",
+    "newValue": "27000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -41057,7 +41416,7 @@
   "shortPosRemainingQuota": "",
   "state": "live",
   "stk": "",
-  "tickSz": "0.001",
+  "tickSz": "0.0001",
   "tradeQuoteCcyList": [
    "USDT"
   ],
@@ -41888,7 +42247,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796094900000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -42065,7 +42430,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796008500000",
+    "newValue": "16000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -42655,7 +43026,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796096400000",
+    "newValue": "33000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -42773,7 +43150,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796124300000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -42832,7 +43215,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796034300000",
+    "newValue": "1900",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -42950,7 +43339,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796124900000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -43009,7 +43404,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796098200000",
+    "newValue": "1500",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -43127,7 +43528,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796100000000",
+    "newValue": "28000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -43186,7 +43593,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796098500000",
+    "newValue": "29000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -43304,7 +43717,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796103300000",
+    "newValue": "5600",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -43363,7 +43782,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796125200000",
+    "newValue": "1200",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -43511,7 +43936,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "17000",
+  "maxMktAmt": "2300",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -43658,7 +44083,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796117400000",
+    "newValue": "4700",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -43835,7 +44266,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796093100000",
+    "newValue": "19000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -43894,7 +44331,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796034000000",
+    "newValue": "2800",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -43953,7 +44396,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796125800000",
+    "newValue": "1400",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -44012,7 +44461,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796102400000",
+    "newValue": "4400",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -44130,7 +44585,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796177700000",
+    "newValue": "1100",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -44189,7 +44650,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796117700000",
+    "newValue": "9700",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -44307,7 +44774,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796099400000",
+    "newValue": "3700",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -44396,7 +44869,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1200",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -44455,7 +44928,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "20000",
+  "maxMktAmt": "2600",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -44573,7 +45046,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1200",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -44661,7 +45134,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796101200000",
+    "newValue": "1200",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -44715,18 +45194,12 @@
   "shortPosRemainingQuota": "",
   "state": "live",
   "stk": "",
-  "tickSz": "0.001",
+  "tickSz": "0.0001",
   "tradeQuoteCcyList": [
    "USDT"
   ],
   "uly": "",
-  "upcChg": [
-   {
-    "effTime": "1795400040000",
-    "newValue": "0.0001",
-    "param": "tickSz"
-   }
-  ]
+  "upcChg": []
  },
  {
   "alias": "",
@@ -44844,7 +45317,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796115600000",
+    "newValue": "6500",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -44962,7 +45441,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796033700000",
+    "newValue": "2800",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -45021,7 +45506,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796095800000",
+    "newValue": "75000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -45257,7 +45748,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796097600000",
+    "newValue": "2500",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -45346,7 +45843,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1300",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -45405,7 +45902,7 @@
   "maxIcebergSz": "999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "2600",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -45493,7 +45990,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796037000000",
+    "newValue": "2100",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -45552,7 +46055,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796118600000",
+    "newValue": "5200",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -45788,7 +46297,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796099700000",
+    "newValue": "24000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -46024,7 +46539,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796096700000",
+    "newValue": "6700",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -46083,7 +46604,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796100900000",
+    "newValue": "1500",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -46113,7 +46640,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1200",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -46201,7 +46728,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796100300000",
+    "newValue": "2400",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -46290,7 +46823,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -46349,7 +46882,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -46408,7 +46941,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "33000",
+  "maxMktAmt": "4800",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -46555,7 +47088,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796097000000",
+    "newValue": "40000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -46614,7 +47153,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796095500000",
+    "newValue": "5400",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -46673,7 +47218,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796036700000",
+    "newValue": "3200",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -46732,7 +47283,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796036400000",
+    "newValue": "1900",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -46850,7 +47407,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796116200000",
+    "newValue": "11000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -46968,7 +47531,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796036100000",
+    "newValue": "1500",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -47027,7 +47596,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796116800000",
+    "newValue": "9500",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -47057,7 +47632,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1200",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -47145,7 +47720,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796102700000",
+    "newValue": "44000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -47263,7 +47844,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796106600000",
+    "newValue": "1200",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -47322,7 +47909,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796101800000",
+    "newValue": "1900",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -47381,7 +47974,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796115300000",
+    "newValue": "4800",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -47411,7 +48010,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "21000",
+  "maxMktAmt": "2500",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -47499,7 +48098,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796094600000",
+    "newValue": "9400",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -47529,7 +48134,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "21000",
+  "maxMktAmt": "3500",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -47617,7 +48222,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796035800000",
+    "newValue": "2300",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -47647,7 +48258,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "19000",
+  "maxMktAmt": "3100",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -47824,7 +48435,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1800",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -47912,7 +48523,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796094000000",
+    "newValue": "11000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -47971,7 +48588,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796118900000",
+    "newValue": "5500",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -48384,7 +49007,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796099100000",
+    "newValue": "19000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -48414,7 +49043,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1300",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -48473,7 +49102,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1200",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -48532,7 +49161,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -48620,7 +49249,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796105700000",
+    "newValue": "53000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -48797,7 +49432,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796095200000",
+    "newValue": "13000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -48856,7 +49497,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796093700000",
+    "newValue": "60000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -48886,7 +49533,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -48974,7 +49621,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796097900000",
+    "newValue": "81000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -49033,7 +49686,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796006520000",
+    "newValue": "0.001",
+    "param": "tickSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -49269,7 +49928,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796119200000",
+    "newValue": "9400",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -49505,7 +50170,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796122200000",
+    "newValue": "1100",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -49535,7 +50206,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1500",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -49594,7 +50265,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "18000",
+  "maxMktAmt": "2400",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -49859,7 +50530,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796115000000",
+    "newValue": "11000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -49977,7 +50654,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796096100000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -50007,7 +50690,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1500",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -50066,7 +50749,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "2500",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -50184,7 +50867,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -50243,7 +50926,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1400",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -50390,7 +51073,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796119500000",
+    "newValue": "8100",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -50508,7 +51197,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796105400000",
+    "newValue": "1300",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -50656,7 +51351,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "59000",
+  "maxMktAmt": "6700",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -50744,7 +51439,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796104200000",
+    "newValue": "2300",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -50803,7 +51504,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796100600000",
+    "newValue": "56000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -51010,7 +51717,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "18000",
+  "maxMktAmt": "3200",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -51187,7 +51894,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "17000",
+  "maxMktAmt": "1300",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -51246,7 +51953,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1200",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -51511,7 +52218,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796013600000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -51629,7 +52342,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796101500000",
+    "newValue": "36000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -51688,7 +52407,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796122800000",
+    "newValue": "2400",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -51742,12 +52467,18 @@
   "shortPosRemainingQuota": "",
   "state": "live",
   "stk": "",
-  "tickSz": "0.01",
+  "tickSz": "0.001",
   "tradeQuoteCcyList": [
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796123400000",
+    "newValue": "2000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -51924,7 +52655,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796106300000",
+    "newValue": "53000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -52006,7 +52743,7 @@
   "instId": "XSNXX-USDT",
   "instIdCode": 449570,
   "instType": "SPOT",
-  "lever": "",
+  "lever": "10",
   "listTime": "1788852600000",
   "longPosRemainingQuota": "",
   "lotSz": "0.0001",
@@ -52101,7 +52838,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796103600000",
+    "newValue": "25000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -52337,7 +53080,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796106000000",
+    "newValue": "93000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -52396,7 +53145,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796102100000",
+    "newValue": "39000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -52514,7 +53269,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796012400000",
+    "newValue": "8600",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -52544,7 +53305,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "24000",
+  "maxMktAmt": "4300",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -52780,7 +53541,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1300",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -52868,7 +53629,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796012100000",
+    "newValue": "5700",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -52986,7 +53753,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796104500000",
+    "newValue": "38000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -53045,7 +53818,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796093400000",
+    "newValue": "23000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -53163,7 +53942,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796011800000",
+    "newValue": "3100",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -53370,7 +54155,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1200",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -53547,7 +54332,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "21000",
+  "maxMktAmt": "3100",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -53635,7 +54420,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796017800000",
+    "newValue": "1500",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -53694,7 +54485,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796114700000",
+    "newValue": "7600",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -53753,7 +54550,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796017500000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -53812,7 +54615,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796016900000",
+    "newValue": "5300",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -54019,7 +54828,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "28000",
+  "maxMktAmt": "4500",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -54107,7 +54916,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796098800000",
+    "newValue": "4500",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -54225,7 +55040,13 @@
    "USDT"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796016300000",
+    "newValue": "2500",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -54432,7 +55253,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1400",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -54491,7 +55312,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "25000",
+  "maxMktAmt": "3000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -55594,7 +56415,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796091600000",
+    "newValue": "440000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -55842,7 +56669,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796031000000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -55996,7 +56829,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "3200",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -56169,7 +57002,7 @@
   "freq": "",
   "futureSettlement": false,
   "groupId": "12",
-  "initPxLmtPct": "0.1",
+  "initPxLmtPct": "0.02",
   "instCategory": "1",
   "instFamily": "",
   "instId": "ACE-USDC",
@@ -56186,7 +57019,7 @@
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
-  "maxPxLmtPct": "0.05",
+  "maxPxLmtPct": "0.65",
   "maxStopSz": "1000000",
   "maxTriggerSz": "99999999999999.0000000000000000",
   "maxTwapSz": "99999999999999.0000000000000000",
@@ -56368,7 +57201,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "5300",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -56678,7 +57511,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "50000",
+  "maxMktAmt": "18000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -56834,7 +57667,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796031600000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -56958,7 +57797,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796031300000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -57082,7 +57927,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796023200000",
+    "newValue": "1100",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -57640,7 +58491,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796029800000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -57888,7 +58745,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796114400000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -58104,7 +58967,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "2800",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -58228,7 +59091,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "2400",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -58322,7 +59185,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796024400000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -58376,7 +59245,7 @@
   "shortPosRemainingQuota": "",
   "state": "live",
   "stk": "",
-  "tickSz": "0.00001",
+  "tickSz": "0.000001",
   "tradeQuoteCcyList": [
    "USDG",
    "USD",
@@ -58446,7 +59315,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796030400000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -58942,7 +59817,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796124000000",
+    "newValue": "1900",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -59406,7 +60287,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "3200",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -59500,7 +60381,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796108100000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -59748,7 +60635,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796026200000",
+    "newValue": "1200",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -59840,7 +60733,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "3400",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -60212,7 +61105,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "3800",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -60554,7 +61447,18 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796007600000",
+    "newValue": "0.00001",
+    "param": "tickSz"
+   },
+   {
+    "effTime": "1796015100000",
+    "newValue": "1200",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -60646,7 +61550,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "3900",
+  "maxMktAmt": "1600",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -61142,7 +62046,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "1900",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -61236,7 +62140,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796028600000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -61328,7 +62238,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "11000",
+  "maxMktAmt": "4100",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -61452,7 +62362,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "3900",
+  "maxMktAmt": "1100",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -61514,7 +62424,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "6700",
+  "maxMktAmt": "1400",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -61732,7 +62642,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796115900000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -61918,7 +62834,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796025300000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -61948,7 +62870,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "1300",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -62476,7 +63398,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796030100000",
+    "newValue": "1600",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -63034,7 +63962,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796109900000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -63188,7 +64122,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "5000",
+  "maxMktAmt": "1100",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -63406,7 +64340,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796116500000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -64212,7 +65152,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796022600000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -64832,7 +65778,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796004000000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -65328,7 +66280,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796005440000",
+    "newValue": "0.000001",
+    "param": "tickSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -65420,7 +66378,7 @@
   "maxIcebergSz": "999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999999",
-  "maxMktAmt": "14000",
+  "maxMktAmt": "3900",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -65700,7 +66658,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796030700000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -65824,7 +66788,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796120700000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -66102,7 +67072,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "2100",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -66258,7 +67228,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796008200000",
+    "newValue": "45000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -66722,7 +67698,7 @@
   "maxIcebergSz": "999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999999",
-  "maxMktAmt": "5300",
+  "maxMktAmt": "1500",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -66816,7 +67792,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796029500000",
+    "newValue": "1100",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -66940,7 +67922,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796090700000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -67188,7 +68176,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796114100000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -67242,7 +68236,7 @@
   "shortPosRemainingQuota": "",
   "state": "live",
   "stk": "",
-  "tickSz": "0.00001",
+  "tickSz": "0.000001",
   "tradeQuoteCcyList": [
    "USDG",
    "USD",
@@ -67404,7 +68398,7 @@
   "maxIcebergSz": "999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999999",
-  "maxMktAmt": "2600",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -67622,7 +68616,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796106900000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -67776,7 +68776,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "1500",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -67994,7 +68994,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796025000000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -68056,7 +69062,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796026500000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -68520,7 +69532,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "7800",
+  "maxMktAmt": "2100",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -68644,7 +69656,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "1400",
+  "maxMktAmt": "1000",
   "maxMktSz": "999999",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -68738,7 +69750,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796007600000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -69048,7 +70066,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796021100000",
+    "newValue": "2300",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -69326,7 +70350,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "14000",
+  "maxMktAmt": "4900",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -69388,7 +70412,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "6700",
+  "maxMktAmt": "2100",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -69946,7 +70970,7 @@
   "maxIcebergSz": "999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999999",
-  "maxMktAmt": "6600",
+  "maxMktAmt": "2100",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -69970,7 +70994,7 @@
   "shortPosRemainingQuota": "",
   "state": "live",
   "stk": "",
-  "tickSz": "0.001",
+  "tickSz": "0.0001",
   "tradeQuoteCcyList": [
    "USDG",
    "USD",
@@ -70566,7 +71590,7 @@
   "maxIcebergSz": "999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999999",
-  "maxMktAmt": "38000",
+  "maxMktAmt": "4500",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -70660,7 +71684,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796023500000",
+    "newValue": "1600",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -71032,7 +72062,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796005200000",
+    "newValue": "3500",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -71124,7 +72160,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "22000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -71248,7 +72284,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "17000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -71434,7 +72470,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "4500",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -71644,7 +72680,7 @@
   "shortPosRemainingQuota": "",
   "state": "live",
   "stk": "",
-  "tickSz": "0.001",
+  "tickSz": "0.0001",
   "tradeQuoteCcyList": [
    "USDG",
    "USD",
@@ -71652,13 +72688,7 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": [
-   {
-    "effTime": "1795399800000",
-    "newValue": "0.0001",
-    "param": "tickSz"
-   }
-  ]
+  "upcChg": []
  },
  {
   "alias": "",
@@ -72184,7 +73214,7 @@
   "maxIcebergSz": "99999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "99999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1600",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -72804,7 +73834,7 @@
   "maxIcebergSz": "9999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "2900",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -73208,7 +74238,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796091900000",
+    "newValue": "57000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -73394,7 +74430,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796179500000",
+    "newValue": "3400",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -73424,7 +74466,7 @@
   "maxIcebergSz": "999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "999999999999",
-  "maxMktAmt": "2800",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -73642,7 +74684,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796024100000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -73890,7 +74938,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796021700000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -73920,7 +74974,7 @@
   "maxIcebergSz": "9999999999999999.0000000000000000",
   "maxLmtAmt": "20000000",
   "maxLmtSz": "9999999999999999",
-  "maxMktAmt": "1000000",
+  "maxMktAmt": "1000",
   "maxMktSz": "1000000",
   "maxPlatOICoinLmt": "",
   "maxPlatOILmt": "",
@@ -74076,7 +75130,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796118000000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -74200,7 +75260,13 @@
    "RLUSD"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796027100000",
+    "newValue": "1000",
+    "param": "maxMktSz"
+   }
+  ]
  },
  {
   "alias": "",
@@ -74666,6 +75732,12 @@
    "SOL"
   ],
   "uly": "",
-  "upcChg": []
+  "upcChg": [
+   {
+    "effTime": "1796018700000",
+    "newValue": "320000",
+    "param": "maxMktSz"
+   }
+  ]
  }
 ]
