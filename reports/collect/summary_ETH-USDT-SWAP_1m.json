@@ -2,8 +2,8 @@
  "inst_id": "ETH-USDT-SWAP",
  "bar": "1m",
  "months": 1,
- "skipped": 82,
- "rows": 41032,
+ "skipped": 83,
+ "rows": 7909,
  "empty_months": [],
- "requests": 411
+ "requests": 80
 }

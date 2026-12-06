@@ -2,10 +2,10 @@
  "inst_id": "ETH-USD_UM_XPERP-310404",
  "bar": "1m",
  "months": 1,
- "skipped": 7,
- "rows": 41034,
+ "skipped": 8,
+ "rows": 7910,
  "empty_months": [
   "2026-03"
  ],
- "requests": 412
+ "requests": 81
 }

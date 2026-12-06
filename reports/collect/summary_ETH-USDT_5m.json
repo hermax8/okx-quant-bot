@@ -2,8 +2,8 @@
  "inst_id": "ETH-USDT",
  "bar": "5m",
  "months": 1,
- "skipped": 82,
- "rows": 8206,
+ "skipped": 83,
+ "rows": 1581,
  "empty_months": [],
- "requests": 83
+ "requests": 16
 }
