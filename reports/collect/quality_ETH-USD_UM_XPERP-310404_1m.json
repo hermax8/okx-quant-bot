@@ -1,16 +1,16 @@
 {
  "inst_id": "ETH-USD_UM_XPERP-310404",
  "bar": "1m",
- "rows": 356814,
+ "rows": 367238,
  "first": "2026-04-01T04:50:00+00:00",
- "last": "2026-12-06T11:49:00+00:00",
- "coverage_pct": 99.397,
+ "last": "2026-12-13T17:33:00+00:00",
+ "coverage_pct": 99.414,
  "duplicates": 0,
  "n_gaps": 1,
  "missing_bars": 2166,
  "largest_gap_min": 2167.0,
  "bad_ohlc": 0,
- "zero_volume_bars": 81981,
+ "zero_volume_bars": 82054,
  "max_abs_logret": 0.05427970078958566,
  "n_logret_over_10pct": 0
 }

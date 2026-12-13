@@ -1,12 +1,12 @@
 {
  "global": {
-  "SPOT": 1258,
-  "SWAP": 559,
-  "FUTURES": 293
+  "SPOT": 1253,
+  "SWAP": 564,
+  "FUTURES": 299
  },
  "eea": {
-  "SPOT": 1258,
-  "SWAP": 559,
-  "FUTURES": 293
+  "SPOT": 1253,
+  "SWAP": 564,
+  "FUTURES": 299
  }
 }

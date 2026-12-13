@@ -3,9 +3,9 @@
  "bar": "1m",
  "months": 1,
  "skipped": 8,
- "rows": 7910,
+ "rows": 18334,
  "empty_months": [
   "2026-03"
  ],
- "requests": 81
+ "requests": 185
 }

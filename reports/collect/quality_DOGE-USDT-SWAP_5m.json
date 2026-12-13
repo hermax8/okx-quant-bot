@@ -1,9 +1,9 @@
 {
  "inst_id": "DOGE-USDT-SWAP",
  "bar": "5m",
- "rows": 673588,
+ "rows": 675673,
  "first": "2020-07-10T03:15:00+00:00",
- "last": "2026-12-06T11:40:00+00:00",
+ "last": "2026-12-13T17:25:00+00:00",
  "coverage_pct": 99.936,
  "duplicates": 0,
  "n_gaps": 1,

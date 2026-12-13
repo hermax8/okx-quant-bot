@@ -1,10 +1,10 @@
 {
  "inst_id": "BTC-USDT",
  "bar": "5m",
- "rows": 728635,
+ "rows": 730720,
  "first": "2020-01-01T00:00:00+00:00",
- "last": "2026-12-06T11:40:00+00:00",
- "coverage_pct": 99.94,
+ "last": "2026-12-13T17:25:00+00:00",
+ "coverage_pct": 99.941,
  "duplicates": 0,
  "n_gaps": 1,
  "missing_bars": 434,
